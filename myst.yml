@@ -38,9 +38,9 @@ project:
       children:
         - file: projects/index.md
 
-    - title: "Reflections"
+    - title: "Blog Posts"
       children:
-        - file: reflections/index.md
+        - file: blogs/index.md
 
 site:
   template: book-theme
