@@ -34,9 +34,31 @@ project:
       children:
         - file: assignments/index.md
 
-    - title: "Projects"
+    - title: "Case Studies"
       children:
-        - file: projects/index.md
+        - file: case_studies/index.md
+          title: Overview
+
+        - file: case_studies/case_study01.md
+          title: "Sign Speak"
+          children:
+            - file: case_studies/signspeak/phase01.md
+              title: "Phase 1: Project Planning"
+
+            - file: case_studies/signspeak/phase02.md
+              title: "Phase 2: Data Collection and Preprocessing"
+
+            - file: case_studies/signspeak/phase03.md
+              title: "Phase 3: Model Design and Initial Experiments"
+
+            - file: case_studies/signspeak/phase04.md
+              title: "Phase 4: Model Evaluation and Analysis"
+
+            - file: case_studies/signspeak/phase05.md
+              title: "Phase 5: Final Case Study Report"
+
+            - file: case_studies/signspeak/Implementation.ipynb
+              title: "Implementation and Experiments"
 
     - title: "Blog Posts"
       children:
