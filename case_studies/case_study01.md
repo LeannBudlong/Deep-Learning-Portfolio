@@ -54,7 +54,7 @@ Hyperparameter tuning, experimental evaluation, comparative analysis, interpreta
 
 The complete Jupyter Notebook contains the implementation, training procedures, experimental results, visualizations, and corresponding interpretations.
 
-[View the Complete Implementation](./signspeak/SignSpeak_FSL_Recognition.ipynb)
+[View the Complete Implementation](./signspeak/Implementation.ipynb)
 
 ## Technologies Used
 
